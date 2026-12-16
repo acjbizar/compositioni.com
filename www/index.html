@@ -27,22 +27,14 @@
     <link rel="manifest" href="https://compositioni.com/manifest.webmanifest">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:700">
     <style>
-        *{border:0;margin:0;outline:0;padding:0;text-decoration:none}
-        body{display:table-cell;height:100vh;margin:auto;text-align:center;vertical-align:middle;width:100vw}
-        h1{color:#fafafa;font-size:12vmin;font-weight:bold;line-height:1;margin:auto;padding:1.5rem 3rem;text-align:center}
+        *{border:0;margin:0;padding:0;text-decoration:none}
+        body{display:table-cell;height:100vh;height:100dvh;margin:auto;text-align:center;vertical-align:middle;width:100vw}
+        h1{color:#fafafa;font-size:12vmin;font-weight:bold;line-height:1;margin:auto;padding:1.5rem 3rem;padding:1.5rem min(3rem,8vw);text-align:center;overflow-wrap:break-word}
         html{background:#112;display:table;font:normal 100%/1.5 'Source Sans Pro','Helvetica Neue',Helvetica,Arial,sans-serif,serif;margin:auto;text-align:center;text-rendering:optimizeLegibility;width:100%}
     </style>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-6227584-61"></script>
-    <script>
-        "use strict";
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-6227584-61');
-    </script>
     <script type="application/ld+json">
         {
-            "@context": "http://schema.org",
+            "@context": "https://schema.org",
             "@type": "VisualArtwork",
             "name": "Composition i",
             "image": "https://compositioni.com/apple-touch-icon-precomposed.png",
@@ -67,7 +59,8 @@
             "artform": "Website",
             "artMedium": "Digital",
             "accessModeSufficient": "visual",
-            "interactivityType": "expositive"
+            "interactivityType": "expositive",
+            "dateCreated": "2012"
         }
     </script>
 </head>
